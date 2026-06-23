@@ -1,3 +1,11 @@
+import formatCurrency from "./utils.js";
+
+import {
+  add,
+  capitalize,
+  APP_VERSION
+} from "./utils.js";
+
 //function square (n) {
 //    return n * n;
 //}
@@ -91,7 +99,14 @@ console.log(cartItems && "View Cart");
 // Fixed version
 console.log(cartItems > 0 && "View Cart");
 
-//i honestly do not know how to go about with question 7
+//7
+console.log(add(5, 10));
+
+console.log(capitalize("frontend"));
+
+console.log(APP_VERSION);
+
+console.log(formatCurrency(45000));
 
 
 
